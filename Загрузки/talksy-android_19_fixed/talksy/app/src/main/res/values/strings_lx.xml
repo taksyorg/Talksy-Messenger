@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lx_41f44468" formatted="false">Посмотреть</string>
+    <string name="lx_962e5a69" formatted="false">Изменить фото</string>
+    <string name="lx_d57eb085" formatted="false">ПРОФИЛЬ</string>
+    <string name="lx_90c23f70" formatted="false">КОНТАКТЫ</string>
+    <string name="lx_11187198" formatted="false">Скрыть номер телефона от других</string>
+    <string name="lx_09eb12ec" formatted="false">Скрыть \@username от других</string>
+    <string name="lx_b516dfd4" formatted="false">Скрыть точное время захода</string>
+    <string name="lx_8e1c0702" formatted="false">Устройства и входы</string>
+    <string name="lx_94c229f1" formatted="false">Город и страна определяются по IP-адресу устройства при входе. В домашней сети (одна Wi-Fi с сервером) точного города не будет — это ожидаемо.</string>
+    <string name="lx_3789b399" formatted="false">Архив</string>
+    <string name="lx_92185f34" formatted="false">Стикеры</string>
+    <string name="lx_1cb3d2d6" formatted="false">Группы</string>
+    <string name="lx_22d67742" formatted="false">Название группы</string>
+    <string name="lx_435b81ec" formatted="false">МОИ ГРУППЫ</string>
+    <string name="lx_71768ea9" formatted="false">У вас пока нет групп — создайте новую или найдите по названию</string>
+    <string name="lx_88c78c9e" formatted="false">Новый чат</string>
+    <string name="lx_55c6879c" formatted="false">Новая группа</string>
+    <string name="lx_0a7425de" formatted="false">Новый канал</string>
+    <string name="lx_6b9a2c38" formatted="false">КОНТАКТЫ В TALKSY</string>
+    <string name="lx_27d4d049" formatted="false">В архиве пока пусто</string>
+    <string name="lx_566481db" formatted="false">Создайте профиль</string>
+    <string name="lx_e3ec2404" formatted="false">Добавьте имя и выберите цвет аватара — это увидят другие пользователи</string>
+    <string name="lx_aee78fe8" formatted="false">Имя</string>
+    <string name="lx_4b1f666b" formatted="false">Фамилия (необязательно)</string>
+    <string name="lx_958908f9" formatted="false">Username (необязательно)</string>
+    <string name="lx_3afdfbcd" formatted="false">ЦВЕТ АВАТАРА</string>
+    <string name="lx_466d45ac" formatted="false">Введите имя</string>
+    <string name="lx_398c7d4f" formatted="false">Готово</string>
+    <string name="lx_939e95a1" formatted="false">Войти</string>
+    <string name="lx_8facb1d1" formatted="false">Название пака стикеров</string>
+    <string name="lx_4864057d" formatted="false">Сохранить</string>
+    <string name="lx_fb8ffc73" formatted="false">Фото</string>
+    <string name="lx_3078d6a9" formatted="false">Видео (до 3 сек)</string>
+    <string name="lx_ee0b5c19" formatted="false">Информация о группе</string>
+    <string name="lx_b088177e" formatted="false">Только админы пишут</string>
+    <string name="lx_ab1979ae" formatted="false">Если включено, обычные участники смогут только читать</string>
+    <string name="lx_b78cefe1" formatted="false">Реакции на сообщения</string>
+    <string name="lx_fbfd7d53" formatted="false">УЧАСТНИКИ</string>
+    <string name="lx_830603aa" formatted="false">Анимации</string>
+    <string name="lx_90b122ba" formatted="false">Список устройств, с которых входили в аккаунт</string>
+    <string name="lx_5626db86" formatted="false">Боты</string>
+    <string name="lx_3c84873f" formatted="false">Создать своего бота или настроить существующего</string>
+    <string name="lx_4eca465a" formatted="false">Это устройство</string>
+    <string name="lx_66622d7c" formatted="false">НАЗВАНИЕ ГРУППЫ</string>
+    <string name="lx_94d0c4ae" formatted="false">Например, Соседи по подъезду</string>
+    <string name="lx_5238ee00" formatted="false">Режим «только админы пишут» можно включить позже — в настройках самой группы (доступно владельцу и админам).</string>
+    <string name="lx_305f4725" formatted="false">Создать группу</string>
+    <string name="lx_4427955b" formatted="false">Прикрепить</string>
+    <string name="lx_f6dab074" formatted="false">Назад</string>
+    <string name="lx_78dbdbe3" formatted="false">Войти по анонимному номеру +888 / +999</string>
+    <string name="lx_856fd905" formatted="false">Только администраторы могут отправлять сообщения в этой группе</string>
+    <string name="lx_eb0b9b0d" formatted="false">Профиль</string>
+    <string name="lx_5f68f531" formatted="false">ТЕЛЕФОН</string>
+    <string name="lx_30e86537" formatted="false">Этот пользователь скрыл часть информации о себе</string>
+    <string name="lx_0d57053c" formatted="false">Заблокировать</string>
+</resources>

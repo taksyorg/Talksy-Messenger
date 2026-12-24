@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comments_count"><item quantity="one">%d კომენტარი</item><item quantity="other">%d კომენტარი</item></plurals>
+    <plurals name="channel_subscribers"><item quantity="one">%d გამომწერი</item><item quantity="other">%d გამომწერი</item></plurals>
+    <plurals name="group_members"><item quantity="one">%d წევრი</item><item quantity="other">%d წევრი</item></plurals>
+</resources>
