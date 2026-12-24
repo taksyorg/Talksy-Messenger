@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <plurals name="comments_count"><item quantity="one">%d Kommentar</item><item quantity="other">%d Kommentare</item></plurals>
-    <plurals name="channel_subscribers"><item quantity="one">%d Abonnent</item><item quantity="other">%d Abonnenten</item></plurals>
-    <plurals name="group_members"><item quantity="one">%d Mitglied</item><item quantity="other">%d Mitglieder</item></plurals>
-</resources>
